@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Kintana",
+    "slug": "kintana",
+    "icon": "./icon.png",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "android"
+    ],
+    "android": {
+      "package": "com.kintana.app"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9a6bbc19-6975-42eb-b3f2-7fad74514d3f"
+      }
+    }
+  }
+}
