@@ -57,7 +57,7 @@ export default function App() {
   const poems = [
   {
     id: '1',
-    title: 'Tsy maty',
+    title: 'Tsy  maty',
     content: `Angamba tsy hay tohanana ny volana sy taona\nFa ny fahatsiarovana mitoetra am-poko foana\n\nAngamba ny alahelo tsy hamoa izay natory\nFa ny saiko adala tsy mino izany akory\n\nAngamba raha ny lasa tsy afaka ny hiverina\nFa ny fahatsiarovana toa sarotra toherina\n\nAngamba raha ny marina no tsorina dia izao\nManina aho ry Dada a, mahatsiaro anao\n\nNy fiononana aloha tsisy e, raha izay no mbola andrasana\nFa ny fahatsiarovana … hoentiko any am-pasana\n\nKintana\nTononkalom-pahatsiarovana (tao anaty alahelo)\n\n06 Mey 2025`,
 category: 'Fahatsiarovana',
   },
